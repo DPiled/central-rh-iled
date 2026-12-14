@@ -1,6 +1,6 @@
 # Central RH · último ping
 
-- Quando: **13/12/2026 23:29** (Brasília)
-- Resposta do banco: `"ok · 2 · 13/12/2026 23:29"`
+- Quando: **14/12/2026 07:15** (Brasília)
+- Resposta do banco: `"ok · 2 · 14/12/2026 07:15"`
 
 Este arquivo é atualizado sozinho pelo robô *Manter Central RH acordada*.
